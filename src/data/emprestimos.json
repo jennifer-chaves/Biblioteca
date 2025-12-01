@@ -1,0 +1,14 @@
+[
+  {
+    "isbn": "978",
+    "matricula": "10",
+    "dataEmprestimo": "2025-11-28T19:36:57.314Z",
+    "dataDevolucao": null
+  },
+  {
+    "isbn": "978",
+    "matricula": "10",
+    "dataEmprestimo": "2025-11-28T20:22:47.816Z",
+    "dataDevolucao": null
+  }
+]
